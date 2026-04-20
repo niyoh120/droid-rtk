@@ -1,0 +1,17 @@
+{
+  "description": "Rewrite Execute commands using rtk for token savings",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Execute",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${DROID_PLUGIN_ROOT}/hooks/rtk-rewrite.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

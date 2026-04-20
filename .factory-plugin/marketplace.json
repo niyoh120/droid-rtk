@@ -1,0 +1,16 @@
+{
+  "name": "rtk-plugins",
+  "description": "RTK integration plugins for Droid - rewrite commands for token savings",
+  "owner": {
+    "name": "RTK",
+    "email": "rtk@rtk.ai"
+  },
+  "plugins": [
+    {
+      "name": "rtk",
+      "description": "RTK integration for Droid - automatically rewrites Execute commands for token savings",
+      "source": "./plugins/rtk",
+      "category": "productivity"
+    }
+  ]
+}
